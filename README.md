@@ -1,0 +1,1 @@
+# This repository marks my first step into GitHub and open-source development. It’s a small New Year greeting project created to celebrate new beginnings, learning, and growth. This project represents the start of my coding journey, with many more to come.
