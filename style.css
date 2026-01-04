@@ -1,6 +1,17 @@
 *{
     padding: 0;
     margin: 0;
+    box-sizing: border-box;
+}
+.container {
+    display: flex;
+    flex-direction: row;      
+    justify-content: center;  
+    align-items: flex-start;  
+    gap: 50px;                  
+    flex-wrap: wrap;           
+    width: 100%;
+    max-width: 1200px; 
 }
 body{
     background-color: black;
@@ -8,12 +19,10 @@ body{
     background-size: cover;
     display:flex ;
     justify-content: center;
-    align-items:center ;
-    margin-top: 100px;
-    margin-right: 50px;
-    overflow: hidden;
-    height: 100vh;
-
+    align-items:flex-start ;
+    padding: 20px;      
+    min-height: 100vh;
+    flex-direction: column;
 }
 .box{
     display:flex ;
@@ -24,23 +33,94 @@ body{
     background-color: #ad401280;
     border-radius: 30px;
     border: 5px dotted #F5E7C6; 
+    width: 90%;
+    max-width: 500px;
+    height: auto;
+    padding: 40px 20px; 
+    flex-direction: column;
+    flex: 0 1 450px;    
 }
 .newyear{
     color: #FAF3E1;
     font-size: 40px;
     font-family:serif;
     text-align: center;
+    letter-spacing: 3px;
+    position: relative;
+    display: inline-block;
+    animation: sparkle 2s linear infinite;
+}
+@keyframes sparkle {
+    0%, 100% {
+        text-shadow: 
+            0 0 5px #fff, 
+            0 0 10px #ffeb3b, 
+            0 0 20px #ffeb3b;
+    }
+    50% {
+        text-shadow: 
+            0 0 10px #fff, 
+            0 0 20px #ffeb3b, 
+            0 0 30px #fff;
+    }
 }
 .yr{
   margin: 50px 50px 100px 50px; 
   font-size: 100px;
+  margin: 20px 0;
+  font-size: 10vw; 
+  line-height: 1;
+  text-shadow: 0 0 10px #ff4500, 0 0 20px #ff6347, 0 0 30px #ffa500;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+@keyframes glow {
+    0% {
+        text-shadow: 0 0 5px #ff4500, 0 0 10px #ff6347, 0 0 15px #ffa500;
+    }
+    50% {
+        text-shadow: 0 0 15px #ff4500, 0 0 25px #ff6347, 0 0 35px #ffa500;
+    }
+    100% {
+        text-shadow: 0 0 5px #ff4500, 0 0 10px #ff6347, 0 0 15px #ffa500;
+    }
 }
 .greet{
     color: #fce5ac;
     font-family: serif;
     margin-left: 40px;
+    max-width: 500px;
+    flex: 0 1 500px;   
 }
 .regards{
     text-align: right;
+    font-size: 1rem;
+}
+/* For tablets and mobiles */
+@media (max-width: 1024px) {
+    .container {
+        flex-direction: column; 
+        align-items: center;    
+    }
+
+    .greet {
+        text-align: center;     
+        margin-top: 20px;       
+    }
+
+    .box {
+        width: 80%;            
+        padding: 30px;
+    }
 }
 
+@media (max-width: 480px) {
+    .box {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .greet {
+        width: 90%;
+        font-size: 0.9rem;
+    }
+}
