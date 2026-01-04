@@ -1,0 +1,46 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: black;
+    background-image: url("blur.jpg");
+    background-size: cover;
+    display:flex ;
+    justify-content: center;
+    align-items:center ;
+    margin-top: 100px;
+    margin-right: 50px;
+    overflow: hidden;
+    height: 100vh;
+
+}
+.box{
+    display:flex ;
+    justify-content: center;
+    align-items:center ;
+    width: 500px;
+    height: 400px;
+    background-color: #ad401280;
+    border-radius: 30px;
+    border: 5px dotted #F5E7C6; 
+}
+.newyear{
+    color: #FAF3E1;
+    font-size: 40px;
+    font-family:serif;
+    text-align: center;
+}
+.yr{
+  margin: 50px 50px 100px 50px; 
+  font-size: 100px;
+}
+.greet{
+    color: #fce5ac;
+    font-family: serif;
+    margin-left: 40px;
+}
+.regards{
+    text-align: right;
+}
+
